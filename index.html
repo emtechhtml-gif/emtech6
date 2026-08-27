@@ -5,182 +5,183 @@
     <link rel="stylesheet" href="styles.css">
     <style>
         .title {
-    color: #5C6AC4;
-}
+            color: #5C6AC4;
+        }
 
-* {
-    box-sizing: border-box;
-}
+        * {
+            box-sizing: border-box;
+        }
 
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 25px;
-    background-image: url("https://i.imgur.com/X9lRZVB.jpeg");
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    color: white;
-}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 25px;
+            background-image: url("https://i.imgur.com/X9lRZVB.jpeg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+        }
 
-header {
-    text-align: center;
-    padding: 50px 20px;
-}
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
 
-header h1 {
-    margin: 0;
-    font-size: 40px;
-    text-shadow: 2px 2px 5px #555;
-}
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+            text-shadow: 2px 2px 5px #555;
+        }
 
-header p {
-    font-size: 18px;
-    text-shadow: 2px 2px 4px #555;
-}
+        header p {
+            font-size: 18px;
+            text-shadow: 2px 2px 4px #555;
+        }
 
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    text-align: center;
-    padding: 15px;
-    background-color: rgba(20, 92, 116, 0.699);
-    backdrop-filter: blur(6px);
-    border-radius: 8px;
-}
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+            padding: 15px;
+            background-color: rgba(20, 92, 116, 0.699);
+            backdrop-filter: blur(6px);
+            border-radius: 8px;
+        }
 
-nav a {
-    display: inline-block;
-    margin: 6px 5px;
-    padding: 10px 16px;
-    background-color: rgba(180, 220, 235, 0.9);
-    color: #385766;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: bold;
-    box-shadow: 0 4px 10px rgba(60, 80, 90, 0.3);
-    transition: background-color 0.3s ease, transform 0.3s ease;
-}
+        nav a {
+            display: inline-block;
+            margin: 6px 5px;
+            padding: 10px 16px;
+            background-color: rgba(180, 220, 235, 0.9);
+            color: #385766;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(60, 80, 90, 0.3);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
 
-nav a:hover {
-    background-color: rgba(160, 210, 230, 0.95);
-    transform: translateY(-2px);
-}
+        nav a:hover {
+            background-color: rgba(160, 210, 230, 0.95);
+            transform: translateY(-2px);
+        }
 
-section {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 20px 30px 30px;
-    scroll-margin-top: 110px;
-}
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px 30px 30px;
+            scroll-margin-top: 110px;
+        }
 
-section + section {
-    margin-top: 1000px;
-}
+        /* Reduced the accidental huge gap between sections */
+        section + section {
+            margin-top: 40px;
+        }
 
-h2 {
-    display: inline-block;
-    margin-bottom: 20px;
-    padding: 12px 22px;
-    background-color: rgba(180, 220, 235, 0.9);
-    color: #385766;
-    border-radius: 10px;
-    box-shadow: 0 5px 12px rgba(60, 80, 90, 0.35);
-}
+        h2 {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 12px 22px;
+            background-color: rgba(180, 220, 235, 0.9);
+            color: #385766;
+            border-radius: 10px;
+            box-shadow: 0 5px 12px rgba(60, 80, 90, 0.35);
+        }
 
-h3 {
-    display: inline-block;
-    padding: 10px 18px;
-    background-color: rgba(180, 220, 235, 0.85);
-    color: #385766;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(60, 80, 90, 0.3);
-}
+        h3 {
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: rgba(180, 220, 235, 0.85);
+            color: #385766;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(60, 80, 90, 0.3);
+        }
 
-p,
-li {
-    line-height: 1.7;
-    text-shadow: 2px 2px 4px black;
-}
+        p,
+        li {
+            line-height: 1.7;
+            text-shadow: 2px 2px 4px black;
+        }
 
-ul {
-    line-height: 1.8;
-}
+        ul {
+            line-height: 1.8;
+        }
 
-.content-image {
-    display: block;
-    width: 100%;
-    max-width: 600px;
-    margin: 15px auto 25px;
-    border-radius: 10px;
-    box-shadow: 0 5px 15px rgba(60, 80, 90, 0.35);
-}
+        .content-image {
+            display: block;
+            width: 100%;
+            max-width: 600px;
+            margin: 15px auto 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(60, 80, 90, 0.35);
+        }
 
-.references p {
-    margin-bottom: 12px;
-}
+        .references p {
+            margin-bottom: 12px;
+        }
 
-.references a {
-    color: #c8effc;
-}
+        .references a {
+            color: #c8effc;
+        }
 
-.references a:hover {
-    color: hotpink;
-}
+        .references a:hover {
+            color: hotpink;
+        }
 
-footer {
-    margin-top: 40px;
-    padding: 25px;
-    color: rgb(208, 239, 252);
-    text-align: center;
-    text-shadow: 2px 2px 4px black;
-}
+        footer {
+            margin-top: 40px;
+            padding: 25px;
+            color: rgb(208, 239, 252);
+            text-align: center;
+            text-shadow: 2px 2px 4px black;
+        }
 
-q {
-    display: block;
-    text-align: center;
-    text-shadow: 2px 2px 4px black;
-}
+        q {
+            display: block;
+            text-align: center;
+            text-shadow: 2px 2px 4px black;
+        }
 
-h4 {
-    text-align: center;
-    text-shadow: 2px 2px 4px black;
-}
+        h4 {
+            text-align: center;
+            text-shadow: 2px 2px 4px black;
+        }
 
-.center-paragraph {
-    text-align: center;
-}
+        .center-paragraph {
+            text-align: center;
+        }
 
-span {
-    color: hotpink;
-}
+        span {
+            color: hotpink;
+        }
 
-section > div {
-    padding: 10px;
-    background-color: rgba(20, 92, 116, 0.699);
-    border: 2px solid #4b7f94;
-    border-radius: 10px;
-}
+        section > div {
+            padding: 10px;
+            background-color: rgba(20, 92, 116, 0.699);
+            border: 2px solid #4b7f94;
+            border-radius: 10px;
+        }
 
-@media (max-width: 600px) {
-    body {
-        padding: 10px;
-    }
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
 
-    header h1 {
-        font-size: 30px;
-    }
+            header h1 {
+                font-size: 30px;
+            }
 
-    section {
-        padding: 15px;
-    }
+            section {
+                padding: 15px;
+            }
 
-    nav a {
-        display: block;
-        margin: 8px 0;
-    }
-}
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+        }
     </style>
 </head>
 
@@ -209,11 +210,13 @@ section > div {
 
         <div>
             <p>
-            <span>Digital well-being</span> and responsible technology use focus on using technology in a <span>healthy, safe, and balanced way.</span> 
-            Today, technology <span>plays an important role</span> in our everyday lives. We use phones, computers, and the internet for <span>studying,
-             communicating, working, and entertainment.</span> However, too much or improper use of technology can affect our <span>health, time, studies,
-              and relationships.</span> That is why it is important to learn how to use technology properly while also taking care of our <span>physical, mental, and social well-being.</span>
-        </p></div>
+                <span>Digital well-being</span> and responsible technology use focus on using technology in a <span>healthy, safe, and balanced way.</span>
+                Today, technology <span>plays an important role</span> in our everyday lives. We use phones, computers, and the internet for
+                <span>studying, communicating, working, and entertainment.</span> However, too much or improper use of technology can affect our
+                <span>health, time, studies, and relationships.</span> That is why it is important to learn how to use technology properly while also taking care of our
+                <span>physical, mental, and social well-being.</span>
+            </p>
+        </div>
     </section>
 
     <section id="importance">
@@ -225,22 +228,29 @@ section > div {
             class="content-image"
         >
 
-       <div><p>Digital well-being is important because technology can affect <span>many parts of our lives.
-       </span> Spending <span>too much time on screens</span> can cause tiredness, eye discomfort, <span>lack of sleep, difficulty concentrating</span>, and less time for exercise.
-           Too much time online can also affect our emotions and <span>relationships</span> with other people.
-</p><br><p>For example, a student who spends too much time playing online games or using social media may have less time for studying, sleeping, exercising, or spending time with family. 
-    Having a <span>proper balance</span> can help students manage their <span>time and responsibilities</span> better.</p></div>
+        <div>
+            <p>
+                Digital well-being is important because technology can affect <span>many parts of our lives.</span> Spending <span>too much time on screens</span> can cause tiredness, eye discomfort,
+                <span>lack of sleep, difficulty concentrating</span>, and less time for exercise. Too much time online can also affect our emotions and <span>relationships</span> with other people.
+            </p>
+            <p>
+                For example, a student who spends too much time playing online games or using social media may have less time for studying, sleeping, exercising, or spending time with family.
+                Having a <span>proper balance</span> can help students manage their <span>time and responsibilities</span> better.
+            </p>
+        </div>
 
         <h3>Overuse of Technology Can Result In:</h3>
 
-       <div><ul>
-            <li>Insufficient sleep or unhealthy sleep patterns</li>
-            <li>Fatigue and eye discomfort</li>
-            <li>Difficulty concentrating on studies or work</li>
-            <li>Reduced physical activity</li>
-            <li>Stress and negative feelings</li>
-            <li>Less time with family and friends</li>
-        </ul></div>
+        <div>
+            <ul>
+                <li>Insufficient sleep or unhealthy sleep patterns</li>
+                <li>Fatigue and eye discomfort</li>
+                <li>Difficulty concentrating on studies or work</li>
+                <li>Reduced physical activity</li>
+                <li>Stress and negative feelings</li>
+                <li>Less time with family and friends</li>
+            </ul>
+        </div>
     </section>
 
     <section id="benefits">
@@ -252,62 +262,82 @@ section > div {
             class="content-image"
         >
 
-        <div><p>
-            Everyone who uses technology can benefit from digital
-            well-being and responsible technology use.
-        </p>
-        <ul>
-            <li><b>Students:</b> can improve their <span>focus, study habits, and time management.</span></li>
-            <li><b>Teachers:</b> can use technology more effectively for <span>teaching and learning.</span></li>
-            <li><b>Parents:</b> can guide their children in using technology <span>safely and properly.</span></li>
-            <li><b>Schools:</b> can create a <span>healthier learning environment.</span></li>
-            <li><b>Everyone:</b> can encourage healthy technology habits at home.</li>
-        </ul>
-        <p>Using technology in a <span>balanced</span> way can help us become more <span>productive</span> while still having enough time for <span>rest, exercise, family, and friends.</span>
-</p></div>
+        <div>
+            <p>
+                Everyone who uses technology can benefit from digital well-being and responsible technology use.
+            </p>
+            <ul>
+                <li><b>Students:</b> can improve their <span>focus, study habits, and time management.</span></li>
+                <li><b>Teachers:</b> can use technology more effectively for <span>teaching and learning.</span></li>
+                <li><b>Parents:</b> can guide their children in using technology <span>safely and properly.</span></li>
+                <li><b>Schools:</b> can create a <span>healthier learning environment.</span></li>
+                <li><b>Everyone:</b> can encourage healthy technology habits at home.</li>
+            </ul>
+            <p>
+                Using technology in a <span>balanced</span> way can help us become more <span>productive</span> while still having enough time for <span>rest, exercise, family, and friends.</span>
+            </p>
+        </div>
     </section>
 
     <section id="responsible">
         <h2>Responsible Technology Use</h2>
-        <div><p><span>Using technology responsibly</span> means being careful about how we use digital devices and how we behave online. We should <span>protect our personal information</span>, create <span>strong passwords</span>, avoid dangerous websites, and <span>think carefully before sharing</span> anything online.</p><br>
-        <p>We should also <span>respect other people</span> on the internet and avoid <span>cyberbullying</span>. Being responsible online means remembering that our actions and words can affect others.
-</p><br><p>Responsible technology use also includes knowing when to <span>take a break</span>. Spending time with family and friends, exercising, doing other activities, and getting <span>enough sleep</span> are important for maintaining digital well-being.</p></div>
+        <div>
+            <p>
+                <span>Using technology responsibly</span> means being careful about how we use digital devices and how we behave online. We should <span>protect our personal information</span>,
+                create strong passwords, and be mindful of what we share on social media and other platforms.
+            </p>
+            <p>
+                We should also <span>respect other people</span> on the internet and avoid <span>cyberbullying</span>. Being responsible online means remembering that our actions and words can affect
+                other people and may cause emotional harm if we are not careful.
+            </p>
+            <p>
+                Responsible technology use also includes knowing when to <span>take a break</span>. Spending time with family and friends, exercising, doing other activities, and getting
+                <span>enough sleep</span> are important to maintain balance and overall health.
+            </p>
+        </div>
     </section>
 
     <section id="tips">
         <h2>Ways to Improve Our Digital Well-being</h2>
 
-        <div><p>
-            There are many simple ways to develop healthy digital habits. We do not need to completely stop using technology. Instead, we need to learn how to manage our use of it.
-        </p><br><p>Here are some helpful tips:
-</p>
+        <div>
+            <p>
+                There are many simple ways to develop healthy digital habits. We do not need to completely stop using technology. Instead, we need to learn how to manage our use of it.
+            </p>
+            <p>Here are some helpful tips:</p>
 
-        <ul>
-            <li><span>Set limits on screen time.</span></li>
-            <li>Decide how much time you will spend using your phone, computer, or other devices.</li>
-            <li><span>Take regular breaks.</span></li>
-            <li>Give your eyes a break and stretch your body after spending time on a screen.</li>
-            <li><span>Get enough sleep.</span></li>
-            <li>Avoid using gadgets too much before sleeping and make sure you get enough rest.</li>
-            <li><span>Spend time with family and friends.</span></li>
-            <li>Do not let gadgets replace real-life conversations and activities.</li>
-            <li><span>Stay physically active.</span></li>
-            <li>Exercise or do physical activities instead of spending all your free time online.</li>
-            <li><span>Protect your personal information.</span></li>
-            <li>Use strong passwords and avoid sharing private information with strangers online.</li>
-            <li><span>Think before you post or share.</span></li>
-            <li>Make sure the information or content you share is safe and appropriate.</li>
-            <li><span>Use technology for useful purposes.</span></li>
-            <li>Use your devices not only for entertainment but also for learning, communication, and other productive activities.</li>
-        </ul></div>
+            <ul>
+                <li><span>Set limits on screen time.</span></li>
+                <li>Decide how much time you will spend using your phone, computer, or other devices.</li>
+                <li><span>Take regular breaks.</span></li>
+                <li>Give your eyes a break and stretch your body after spending time on a screen.</li>
+                <li><span>Get enough sleep.</span></li>
+                <li>Avoid using gadgets too much before sleeping and make sure you get enough rest.</li>
+                <li><span>Spend time with family and friends.</span></li>
+                <li>Do not let gadgets replace real-life conversations and activities.</li>
+                <li><span>Stay physically active.</span></li>
+                <li>Exercise or do physical activities instead of spending all your free time online.</li>
+                <li><span>Protect your personal information.</span></li>
+                <li>Use strong passwords and avoid sharing private information with strangers online.</li>
+                <li><span>Think before you post or share.</span></li>
+                <li>Make sure the information or content you share is safe and appropriate.</li>
+                <li><span>Use technology for useful purposes.</span></li>
+                <li>Use your devices not only for entertainment but also for learning, communication, and other productive activities.</li>
+            </ul>
+        </div>
+
         <h2>CONCLUSION</h2>
-        <div><p>Digital well-being is about finding a <span>healthy balance</span> between <span>technology and real life</span>. Technology is helpful in many ways, but using it too much can affect our <span>health, studies, relationships, and daily activities</span>. By <span>using technology responsibly, setting limits, taking breaks, protecting our information</span>, and spending time away from screens, we can enjoy the <span>benefits of technology</span> while still taking care of ourselves. </p></div>
-        <br><h4><q>Be the user of technology, not the one being used by it</q></h4>
+        <div>
+            <p>
+                Digital well-being is about finding a <span>healthy balance</span> between <span>technology and real life</span>. Technology is helpful in many ways, but using it too much can affect our
+                physical and mental health as well as our relationships. Practicing responsible use helps us enjoy the benefits of technology while protecting our well-being.
+            </p>
+            <h4><q>Be the user of technology, not the one being used by it</q></h4>
+        </div>
     </section>
 
     <section id="references" class="references">
         <h2>References</h2>
-       
 
         <p>
             <a href="https://www.starkhelpcentral.com/benefits-of-digital-wellness-and-how-to-implement-healthy-tech-habits/">
@@ -327,14 +357,14 @@ section > div {
             </a>
         </p>
         <hr>
-        <h4>Members&Role</h4>
+        <h4>Members &amp; Role</h4>
         <p class="center-paragraph"><b>Leader</b> : Villafuerte, April Rochelle<br>
-<b>Content researcher</b> : Samson, Earl Joaquin<br>
-<b>Content writer</b> :  Benlot, Rheanna Marie<br>
-<b>Html / Css developer</b> : Villafuerte, April Rochelle<br>
-<b>Graphic Designer</b> : Pelaez, Julia<br>
-<b>Publisher</b> : Villafuerte, April Rochelle <br>
-<b>Presenters</b> :Gevera, Ron Harixx & Pelaez, Julia</p>
+        <b>Content researcher</b> : Samson, Earl Joaquin<br>
+        <b>Content writer</b> :  Benlot, Rheanna Marie<br>
+        <b>Html / Css developer</b> : Villafuerte, April Rochelle<br>
+        <b>Graphic Designer</b> : Pelaez, Julia<br>
+        <b>Publisher</b> : Villafuerte, April Rochelle <br>
+        <b>Presenters</b> : Gevera, Ron Harixx &amp; Pelaez, Julia</p>
     </section>
     <footer>&copy; 2026 | Group 6 | All rights reserved to Arts and Design, Don Vicente Rama Memorial National Highschool
     </footer>
