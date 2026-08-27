@@ -2,399 +2,338 @@
 <html>
 <head>
     <title>The Future of Digital Well-being</title>
-
+    <link rel="stylesheet" href="styles.css">
     <style>
+        .title {
+    color: #5C6AC4;
+}
 
-        /* MAIN PAGE */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-image: url("images/new.jpg");
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            color: white;
-        }
+* {
+    box-sizing: border-box;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+    background-image: url("https://i.imgur.com/X9lRZVB.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
 
-        /* HEADER */
-        header {
-            text-align: center;
-            padding: 50px 20px;
-        }
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
 
-        header h1 {
-            margin: 0;
-            font-size: 40px;
-            text-shadow: 2px 2px 5px #555;
-        }
+header h1 {
+    margin: 0;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px #555;
+}
 
-        header p {
-            font-size: 18px;
-            text-shadow: 2px 2px 4px #555;
-        }
+header p {
+    font-size: 18px;
+    text-shadow: 2px 2px 4px #555;
+}
 
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(20, 92, 116, 0.699);
+    backdrop-filter: blur(6px);
+    border-radius: 8px;
+}
 
-        /* NAVIGATION */
-        nav {
-            text-align: center;
-            padding: 15px;
-        }
+nav a {
+    display: inline-block;
+    margin: 6px 5px;
+    padding: 10px 16px;
+    background-color: rgba(180, 220, 235, 0.9);
+    color: #385766;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(60, 80, 90, 0.3);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
 
-        nav a {
-            display: inline-block;
-            background-color: rgba(180, 220, 235, 0.90);
-            color: #385766;
-            text-decoration: none;
-            margin: 6px 5px;
-            padding: 10px 16px;
-            border-radius: 8px;
-            font-weight: bold;
-            box-shadow: 0 4px 10px rgba(60, 80, 90, 0.30);
-        }
+nav a:hover {
+    background-color: rgba(160, 210, 230, 0.95);
+    transform: translateY(-2px);
+}
 
-        nav a:hover {
-            background-color: rgba(160, 210, 230, 0.95);
-        }
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px 30px 30px;
+    scroll-margin-top: 110px;
+}
 
+section + section {
+    margin-top: 1000px;
+}
 
-        /* CONTENT SECTIONS */
-        section {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 20px 30px 30px;
-        }
+h2 {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 12px 22px;
+    background-color: rgba(180, 220, 235, 0.9);
+    color: #385766;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(60, 80, 90, 0.35);
+}
 
+h3 {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: rgba(180, 220, 235, 0.85);
+    color: #385766;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(60, 80, 90, 0.3);
+}
 
-        /* TITLE BOXES */
-        h2 {
-            display: inline-block;
-            background-color: rgba(180, 220, 235, 0.90);
-            color: #385766;
-            padding: 12px 22px;
-            border-radius: 10px;
-            box-shadow: 0 5px 12px rgba(60, 80, 90, 0.35);
-            margin-bottom: 20px;
-        }
+p,
+li {
+    line-height: 1.7;
+    text-shadow: 2px 2px 4px black;
+}
 
-        h3 {
-            display: inline-block;
-            background-color: rgba(180, 220, 235, 0.85);
-            color: #385766;
-            padding: 10px 18px;
-            border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(60, 80, 90, 0.30);
-        }
+ul {
+    line-height: 1.8;
+}
 
+.content-image {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 15px auto 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(60, 80, 90, 0.35);
+}
 
-        /* TEXT */
-        p, li {
-            line-height: 1.7;
-            text-shadow: 2px 2px 4px #555;
-        }
+.references p {
+    margin-bottom: 12px;
+}
 
-        ul {
-            line-height: 1.8;
-        }
+.references a {
+    color: #c8effc;
+}
 
+.references a:hover {
+    color: hotpink;
+}
 
-        /* CONTENT IMAGES */
-        .content-image {
-            width: 100%;
-            max-width: 600px;
-            display: block;
-            margin: 15px auto 25px;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(60, 80, 90, 0.35);
-        }
+footer {
+    margin-top: 40px;
+    padding: 25px;
+    color: rgb(208, 239, 252);
+    text-align: center;
+    text-shadow: 2px 2px 4px black;
+}
 
+q {
+    display: block;
+    text-align: center;
+    text-shadow: 2px 2px 4px black;
+}
 
-        /* REFERENCES */
-        .references p {
-            margin-bottom: 12px;
-        }
+h4 {
+    text-align: center;
+    text-shadow: 2px 2px 4px black;
+}
 
+.center-paragraph {
+    text-align: center;
+}
 
-        /* FOOTER */
-        footer {
-            text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-        }
+span {
+    color: hotpink;
+}
 
+section > div {
+    padding: 10px;
+    background-color: rgba(20, 92, 116, 0.699);
+    border: 2px solid #4b7f94;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
     </style>
 </head>
 
-
 <body>
-
-
-    <!-- HEADER -->
-
     <header>
-
         <h1>The Future of Digital Well-being</h1>
-
-        <p>
-          
-        </p>
-
     </header>
-<!-- NAVIGATION -->
 
     <nav>
-
         <a href="#introduction">Introduction</a>
-
         <a href="#importance">Importance</a>
-
         <a href="#benefits">Benefits</a>
-
         <a href="#responsible">Responsible Use</a>
-
         <a href="#tips">Tips</a>
-
         <a href="#references">References</a>
-
     </nav>
 
-
-
-    <!-- INTRODUCTION -->
-
     <section id="introduction">
-
         <h2>Introduction</h2>
 
-        <img 
+        <img
             src="https://i.imgur.com/yJonuFY.jpeg"
             alt="Digital Well-being"
             class="content-image"
         >
 
-        <p>
-            Digital well-being and responsible technology use focus on
-            utilizing technology in a healthy, secure, and balanced manner.
-            Technology plays an important role in our everyday lives.
-        </p>
-
-        <p>
-            We use phones, computers, and the internet for learning,
-            communicating, working, and entertainment. However, excessive
-            or improper use of technology can affect our health, time
-            management, education, and relationships.
-        </p>
-
-        <p>
-            Digital well-being emphasizes the proper use of technology
-            while taking care of our physical, mental, and social health.
-        </p>
-
+        <div>
+            <p>
+            <span>Digital well-being</span> and responsible technology use focus on using technology in a <span>healthy, safe, and balanced way.</span> 
+            Today, technology <span>plays an important role</span> in our everyday lives. We use phones, computers, and the internet for <span>studying,
+             communicating, working, and entertainment.</span> However, too much or improper use of technology can affect our <span>health, time, studies,
+              and relationships.</span> That is why it is important to learn how to use technology properly while also taking care of our <span>physical, mental, and social well-being.</span>
+        </p></div>
     </section>
 
-
-
-    <!-- IMPORTANCE -->
-
     <section id="importance">
-
         <h2>Why Is Digital Well-being Important?</h2>
 
-        <img 
+        <img
             src="https://i.imgur.com/GHWtra7.jpeg"
             alt="Importance of Digital Well-being"
             class="content-image"
         >
 
-        <p>
-            Digital wellness is important because technology can influence
-            many aspects of our lives. Excessive screen time can lead to
-            fatigue, disrupted sleep, reduced concentration, and less time
-            for physical activity.
-        </p>
-
-        <p>
-            Spending too much time online can also affect our emotions and
-            relationships. Learning how to manage technology use can help
-            us maintain a better balance between our digital and real lives.
-        </p>
+       <div><p>Digital well-being is important because technology can affect <span>many parts of our lives.</span> Spending <span>too much time on screens</span> can cause tiredness, eye discomfort, <span>lack of sleep, difficulty concentrating</span>, and less time for exercise. Too much time online can also affect our emotions and <span>relationships</span> with other people.
+</p><br><p>For example, a student who spends too much time playing online games or using social media may have less time for studying, sleeping, exercising, or spending time with family. Having a <span>proper balance</span> can help students manage their <span>time and responsibilities</span> better.</p></div>
 
         <h3>Overuse of Technology Can Result In:</h3>
 
-        <ul>
-
-            <li>
-                Insufficient sleep or unhealthy sleep patterns
-            </li>
-
-            <li>
-                Fatigue and eye discomfort
-            </li>
-
-            <li>
-                Difficulty concentrating on studies or work
-            </li>
-
-            <li>
-                Reduced physical activity
-            </li>
-
-            <li>
-                Stress and negative feelings
-            </li>
-
-            <li>
-                Less time with family and friends
-            </li>
-
-        </ul>
-
+       <div><ul>
+            <li>Insufficient sleep or unhealthy sleep patterns</li>
+            <li>Fatigue and eye discomfort</li>
+            <li>Difficulty concentrating on studies or work</li>
+            <li>Reduced physical activity</li>
+            <li>Stress and negative feelings</li>
+            <li>Less time with family and friends</li>
+        </ul></div>
     </section>
 
-
-
-    <!-- BENEFITS -->
-
     <section id="benefits">
-
         <h2>Who Can Benefit?</h2>
 
-        <img 
+        <img
             src="https://i.imgur.com/HwXQwM3.jpeg"
             alt="Benefits of Digital Well-being"
             class="content-image"
         >
 
-        <p>
+        <div><p>
             Everyone who uses technology can benefit from digital
             well-being and responsible technology use.
         </p>
-
         <ul>
-
-            <li>
-                <b>Students:</b> Can improve concentration and study habits.
-            </li>
-
-            <li>
-                <b>Teachers:</b> Can use technology more effectively for learning.
-            </li>
-
-            <li>
-                <b>Parents:</b> Can help children use devices safely.
-            </li>
-
-            <li>
-                <b>Schools:</b> Can encourage healthy digital practices.
-            </li>
-
-            <li>
-                <b>Everyone:</b> Can develop positive and responsible digital habits.
-            </li>
-
+            <li><b>Students:</b> can improve their <span>focus, study habits, and time management.</span></li>
+            <li><b>Teachers:</b> can use technology more effectively for <span>teaching and learning.</span></li>
+            <li><b>Parents:</b> can guide their children in using technology <span>safely and properly.</span></li>
+            <li><b>Schools:</b> can create a <span>healthier learning environment.</span></li>
+            <li><b>Everyone:</b> can encourage healthy technology habits at home.</li>
         </ul>
-
+        <p>Using technology in a <span>balanced</span> way can help us become more <span>productive</span> while still having enough time for <span>rest, exercise, family, and friends.</span>
+</p></div>
     </section>
-
-
-
-    <!-- RESPONSIBLE USE -->
 
     <section id="responsible">
-
         <h2>Responsible Technology Use</h2>
-
-        <p>
-            Using technology responsibly also means being careful about
-            our actions online. We should protect our personal information,
-            create strong passwords, avoid dangerous websites, and think
-            carefully before sharing information.
-        </p>
-
-        <p>
-            We should also respect other people online and avoid
-            cyberbullying. Being responsible online helps create a safer
-            and healthier digital environment.
-        </p>
-
+        <div><p><span>Using technology responsibly</span> means being careful about how we use digital devices and how we behave online. We should <span>protect our personal information</span>, create <span>strong passwords</span>, avoid dangerous websites, and <span>think carefully before sharing</span> anything online.</p><br>
+        <p>We should also <span>respect other people</span> on the internet and avoid <span>cyberbullying</span>. Being responsible online means remembering that our actions and words can affect others.
+</p><br><p>Responsible technology use also includes knowing when to <span>take a break</span>. Spending time with family and friends, exercising, doing other activities, and getting <span>enough sleep</span> are important for maintaining digital well-being.</p></div>
     </section>
-
-
-
-    <!-- TIPS -->
 
     <section id="tips">
-
         <h2>Ways to Improve Our Digital Well-being</h2>
 
-        <p>
-            We do not need to completely stop using technology. Instead,
-            we need to learn how to manage our usage and develop healthy
-            digital habits.
-        </p>
+        <div><p>
+            There are many simple ways to develop healthy digital habits. We do not need to completely stop using technology. Instead, we need to learn how to manage our use of it.
+        </p><br><p>Here are some helpful tips:
+</p>
 
         <ul>
-
-            <li>
-                Set limits on screen time.
-            </li>
-
-            <li>
-                Take regular breaks from screens.
-            </li>
-
-            <li>
-                Give your eyes a rest.
-            </li>
-
-            <li>
-                Stretch and stay physically active.
-            </li>
-
-            <li>
-                Spend time with family and friends.
-            </li>
-
-            <li>
-                Get enough sleep.
-            </li>
-
-            <li>
-                Think before sharing information online.
-            </li>
-
-            <li>
-                Practice respectful online behavior.
-            </li>
-
-        </ul>
-
+            <li><span>Set limits on screen time.</span></li>
+            <li>Decide how much time you will spend using your phone, computer, or other devices.</li>
+            <li><span>Take regular breaks.</span></li>
+            <li>Give your eyes a break and stretch your body after spending time on a screen.</li>
+            <li><span>Get enough sleep.</span></li>
+            <li>Avoid using gadgets too much before sleeping and make sure you get enough rest.</li>
+            <li><span>Spend time with family and friends.</span></li>
+            <li>Do not let gadgets replace real-life conversations and activities.</li>
+            <li><span>Stay physically active.</span></li>
+            <li>Exercise or do physical activities instead of spending all your free time online.</li>
+            <li><span>Protect your personal information.</span></li>
+            <li>Use strong passwords and avoid sharing private information with strangers online.</li>
+            <li><span>Think before you post or share.</span></li>
+            <li>Make sure the information or content you share is safe and appropriate.</li>
+            <li><span>Use technology for useful purposes.</span></li>
+            <li>Use your devices not only for entertainment but also for learning, communication, and other productive activities.</li>
+        </ul></div>
+        <h2>CONCLUSION</h2>
+        <div><p>Digital well-being is about finding a <span>healthy balance</span> between <span>technology and real life</span>. Technology is helpful in many ways, but using it too much can affect our <span>health, studies, relationships, and daily activities</span>. By <span>using technology responsibly, setting limits, taking breaks, protecting our information</span>, and spending time away from screens, we can enjoy the <span>benefits of technology</span> while still taking care of ourselves. </p></div>
+        <br><h4><q>Be the user of technology, not the one being used by it</q></h4>
     </section>
 
-
-
-    <!-- REFERENCES -->
-
     <section id="references" class="references">
-
-        <h2>References</h2> 
-<br> <br> <a href="https://www.starkhelpcentral.com/benefits-of-digital-wellness-and-how-to-implement-healthy-tech-habits/? fbclid=IwY2xjawT3vaBwZG9mBWV4dG4DYWVtAjExAHNydGMGYXBwX21kDDM1MD Y4NTUzMTcyOAABHgs_TRJy1nQHDKxKsR_UP9UpArvifGnkJGoCYOVZpJhMFkuwi FAI2Xmr1mr6_aem_qrhPfbCUOBXukmIL4qKOmw">https://www.starkhelpcentral.com/benefits-of-digital-wellness-and-how-to-implement-healthy-tech-habits/? fbclid=IwY2xjawT3vaBwZG9mBWV4dG4DYWVtAjExAHNydGMGYXBwX21kDDM1MD Y4NTUzMTcyOAABHgs_TRJy1nQHDKxKsR_UP9UpArvifGnkJGoCYOVZpJhMFkuwi FAI2Xmr1mr6_aem_qrhPfbCUOBXukmIL4qKOmw </a>
-
-<br> <br> <a href="https://link.springer.com/article/10.1007/s44155-  025-00259-5?
-fbclid=IwcGRvZgV1eHRuA2F1bQIxMABicm1kETFPZVF2cDFWeFNodmxMU29sc3 J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHs9UudrVCmoMc8bKmKRXXLQeZ HrHyB6dmUsR1Y8YTby4S4HWw@mhmx5uqgyo_aem_60WX00Bh851MkWvKkilMcQ">https://link.springer.com/article/10.1007/s44155-025-00259-5?
-fbclid=IwcGRvZgV1eHRuA2F1bQIxMABicm1kETFPZVF2cDFWeFNodmxMU29sc3 J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHs9UudrVCmoMc8bKmKRXXLQeZ HrHyB6dmUsR1Y8YTby4S4HWw@mhmx5uqgyo_aem_60WX00Bh851MkWvKkilMcQ</a>  
-
-<br> <br> <a href="https://books.google.com/books?hl=en&lr=&id=upbZEQAAQBAJ&oi=fnd&pg=PA287&dq=Digital+Well-being+and+Responsible+Technology+Use&ots=tzkZtu1BxA&sig=QRMYgba84zx_kMalYO4NDiQHgiI">https://books.google.com/books?hl=en&lr=&id=upbZEQAAQBAJ&oi=fnd&pg=PA287&dq=Digital+Well-being+and+Responsible+Technology+Use&ots=tzkZtu1BxA&sig=QRMYgba84zx_kMalYO4NDiQHgiI </a>
-
-    <!-- FOOTER -->
-
-    <footer>
+        <h2>References</h2>
+       
 
         <p>
-            Digital Well-being | Responsible Technology Use
+            <a href="https://www.starkhelpcentral.com/benefits-of-digital-wellness-and-how-to-implement-healthy-tech-habits/">
+                Stark Help Central: Benefits of Digital Wellness
+            </a>
         </p>
 
-    </footer>
+        <p>
+            <a href="https://link.springer.com/article/10.1007/s44155-025-00259-5">
+                Springer: Digital Well-being Research
+            </a>
+        </p>
 
+        <p>
+            <a href="https://books.google.com/books?hl=en&lr=&id=upbZEQAAQBAJ&oi=fnd&pg=PA287&dq=Digital+Well-being+and+Responsible+Technology+Use">
+                Google Books: Digital Well-being and Responsible Technology Use
+            </a>
+        </p>
+        <hr>
+        <h4>Members&Role</h4>
+        <p class="center-paragraph"><b>Leader</b> : Villafuerte, April Rochelle<br>
+<b>Content researcher</b> : Samson, Earl Joaquin<br>
+<b>Content writer</b> :  Benlot, Rheanna Marie<br>
+<b>Html / Css developer</b> : Villafuerte, April Rochelle<br>
+<b>Graphic Designer</b> : Pelaez, Julia<br>
+<b>Publisher</b> : Villafuerte, April Rochelle <br>
+<b>Presenters</b> :Gevera, Ron Harixx & Pelaez, Julia</p>
+    </section>
+    <footer>&copy; 2026 | Group 6 | All rights reserved to Arts and Design, Don Vicente Rama Memorial National Highschool
+    </footer>
 </body>
 </html>
